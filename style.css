@@ -1,0 +1,82 @@
+h1 {
+    background-color: green;
+    color:rgb(227, 252, 0);
+    text-align: center;
+}
+body{
+    background-color: rgb(0, 255, 200);
+}
+
+img{
+    width: 700px;
+    height: 500px;
+    border: 15px solid red;
+    margin: 15px;
+    object-fit: cover;
+}
+
+.rust{
+    border-bottom: 15px solid green;
+}
+.rust1{
+    border-top-left-radius: 550px 100px;
+}
+h2{
+    color: rgb(255, 0, 0);
+}
+p{
+    color: #0011ff;
+}
+
+a{
+    color: red;
+    text-decoration: none;
+    font-style: italic;
+}
+.my-favorite-game{
+color: #ff0000f5;
+}
+.li1{
+     text-decoration: underline;
+}
+
+.rast{
+    color: rgb(0, 0, 0);
+    list-style: circle;
+}
+
+.li1{
+    text-decoration: underline;
+}
+
+.span{
+    color: deeppink;
+    font-weight:bold;
+}
+.text{
+    border-top: 2px solid  crimson;
+    border-bottom: 2px double red;
+    border-right: 6px dashed  black;
+    border-left: 6px dotted  blue;
+}
+.roblox{
+    color: rgb(255, 0, 0);
+    font-weight: bold;
+}
+.one{
+   width: 300px;  
+   height: 200px;
+   border-width: 2px;
+   border-color:brown ;
+   vertical-align: middle;
+}
+.last-span{
+    color: rgb(217, 255, 0);
+}
+.rust-li{
+    color: rgb(0, 255, 42);
+background-color: darkmagenta;
+}
+ ol{
+    list-style-position: inside;
+ }
